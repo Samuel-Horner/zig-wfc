@@ -2,11 +2,11 @@
     .name = .zig_wfc,
     .version = "0.0.0",
     .fingerprint = 0xf45138366982a2d2, // Changing this has security and trust implications.
-    .minimum_zig_version = "0.14.1",
+    .minimum_zig_version = "0.15.1",
     .dependencies = .{
         .zig_arg_parser = .{
-            .url = "git+https://github.com/Samuel-Horner/zig-arg-parser.git#6e1e40e8dd1cea6fea39e1bc7b89531be5889157",
-            .hash = "zig_arg_parser-0.0.0-lhm1fohVAABoSDkRTZT8x4fZsa00i0wVW95NQUTZuKzN",
+            .url = "git+https://github.com/Samuel-Horner/zig-arg-parser.git#10164a44bdac90972cabf6812307fda8b4dd1d7b",
+            .hash = "zig_arg_parser-0.0.0-lhm1flFUAAAvB8PMhCfjliuOJDFjVvhQAWz-vKin3P4U",
         },
     },
     .paths = .{
